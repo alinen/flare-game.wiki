@@ -5,6 +5,10 @@ Welcome to the flare-game wiki!
 source flare-game/mods/fantasyCore/images/tilesets/
 similar location for changing character textures
 
+LootManager.cpp allows to change loot drop and chance for both items and in game gold. 
+Avatar.cpp sets up the base starter character stats and abilities. 
+EffectManager.cpp so far I understand allows to change the characters attack speed (line 645)
+
 MapCollision.cpp deals with walls and blocks 
 Currently workng on Map.cpp and its functionality
 
