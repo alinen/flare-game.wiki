@@ -15,3 +15,7 @@ Currently workng on Map.cpp and its functionality
 there are files that affect the tiles in fantasycore/tilesetdefs
 {tile = 16,852,344,64,32,32,16}
 first number appears to be a unique tile ID
+
+
+Tiled maps are made through 2D editor Tiled, I found possible sprites. Map settings are isometric, 64x64 and tile dimensions are 64x32. A video was taken for map customization. 
+
