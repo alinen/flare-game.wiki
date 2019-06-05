@@ -18,6 +18,8 @@ first number appears to be a unique tile ID
 changing the image file at the top of  this file changes what tileset the game uses to render a map, however the tile IDs and their positions are still undefined on how to use.
 
 to find game backgrounds/objects and collision definitions we go to /.../mods/alpha_demo/maps
+There are image files here that possible need to change but there is no clue as to whether they affect the map as desired.
+
 
 Tiled maps are made through 2D editor Tiled, I found possible sprites. Map settings are isometric, 64x64 and tile dimensions are 64x32. A video was taken for map customization. 
 
