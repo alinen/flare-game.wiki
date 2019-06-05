@@ -15,6 +15,7 @@ Currently workng on Map.cpp and its functionality
 there are files that affect the tiles in /.../mods/fantasycore/tilesetdefs 
 {tile = 16,852,344,64,32,32,16}
 first number appears to be a unique tile ID
+changing the image file at the top of  this file changes what tileset the game uses to render a map, however the tile IDs and their positions are still undefined on how to use.
 
 to find game backgrounds/objects and collision definitions we go to /.../mods/alpha_demo/maps
 
