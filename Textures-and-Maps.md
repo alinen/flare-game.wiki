@@ -12,10 +12,12 @@ EffectManager.cpp so far I understand allows to change the characters attack spe
 MapCollision.cpp deals with walls and blocks 
 Currently workng on Map.cpp and its functionality
 
-there are files that affect the tiles in fantasycore/tilesetdefs
+there are files that affect the tiles in /.../mods/fantasycore/tilesetdefs 
 {tile = 16,852,344,64,32,32,16}
 first number appears to be a unique tile ID
 
+to find game backgrounds/objects and collision definitions we go to /.../mods/alpha_demo/maps
 
 Tiled maps are made through 2D editor Tiled, I found possible sprites. Map settings are isometric, 64x64 and tile dimensions are 64x32. A video was taken for map customization. 
 
+When loading up a new map in Tiled, we start with an Isometric Map, 64x64 map with 64x32 tile size. Top down viewpoint
